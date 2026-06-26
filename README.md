@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="Project logo" width="180">
+</p>
+
 # ThermalFlow-FVM
 
 Numerical simulation of steady-state heat transfer in a fluid heater using Finite Volume Method.
